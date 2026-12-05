@@ -1,16 +1,14 @@
-<div dir="rtl">
+<h1 dir="rtl">محمد بن عبدالفتاح العمراني</h1>
 
-# محمد بن عبدالفتاح العمراني
+<p dir="rtl">أطوّر تطبيقات سطح المكتب ومواقع الويب. هنا أشارك مشاريعي وطريقة بنائها.</p>
 
-أطوّر تطبيقات سطح المكتب ومواقع الويب، وأشارك مشاريعي هنا.
+<p dir="rtl"><a href="https://mohammedorax.github.io/mohammed-cv/">زيارة موقعي الشخصي</a></p>
 
-[موقعي الشخصي](https://mohammedorax.github.io/mohammed-cv/)
+<h2 dir="rtl">مشاريع مختارة</h2>
 
-## مشاريع مختارة
-
-- [OraxDesk](https://github.com/Mohammedorax/OraxDesk) — تطبيق للتحكم بسطح المكتب عن بُعد. **Rust**
-- [OraxRecordly](https://github.com/Mohammedorax/OraxRecordly) — تطبيق لتسجيل الشاشة وتحرير الفيديو. **TypeScript**
-- [Orax Pharmacy](https://github.com/Mohammedorax/oraxpharmacy-site) — الموقع التعريفي لنظام إدارة الصيدليات. **HTML**
-- [Mohammed CV](https://github.com/Mohammedorax/mohammed-cv) — موقعي الشخصي لعرض أعمالي ونبذة عني. **HTML وCSS وJavaScript**
-
-</div>
+<ul dir="rtl">
+<li dir="rtl"><a href="https://github.com/Mohammedorax/OraxDesk"><strong dir="ltr">OraxDesk</strong></a> — الوصول إلى سطح المكتب والتحكم به عن بُعد. <code dir="ltr">Rust</code></li>
+<li dir="rtl"><a href="https://github.com/Mohammedorax/OraxRecordly"><strong dir="ltr">OraxRecordly</strong></a> — تسجيل الشاشة وتحرير الفيديو. <code dir="ltr">TypeScript</code></li>
+<li dir="rtl"><a href="https://github.com/Mohammedorax/oraxpharmacy-site"><strong dir="ltr">Orax Pharmacy</strong></a> — الموقع التعريفي لنظام إدارة الصيدليات. <code dir="ltr">HTML</code></li>
+<li dir="rtl"><a href="https://github.com/Mohammedorax/mohammed-cv"><strong dir="ltr">Mohammed CV</strong></a> — عرض أعمالي ونبذة عني. <code dir="ltr">HTML · CSS · JavaScript</code></li>
+</ul>
