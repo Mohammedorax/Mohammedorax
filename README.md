@@ -1,6 +1,7 @@
 <h1 dir="rtl">محمد بن عبدالفتاح العمراني</h1>
 
-<p dir="rtl">أطوّر تطبيقات سطح المكتب ومواقع الويب. هنا أشارك مشاريعي وطريقة بنائها.</p>
+<p dir="rtl">أطوّر تطبيقات سطح المكتب ومواقع الويب.</p>
+<p dir="ltr">I build desktop apps and websites.</p>
 
 <p dir="rtl"><a href="https://mohammedorax.github.io/mohammed-cv/">زيارة موقعي الشخصي</a></p>
 
